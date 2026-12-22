@@ -1,6 +1,7 @@
 {
   "name": "kaneo-plugin-portfolio-gantt",
   "version": "0.1.0",
+  "private": true,
   "description": "Portfolio-level Gantt chart across all projects for Kaneo",
   "license": "MIT",
   "type": "module",
@@ -21,17 +22,16 @@
   },
   "files": ["dist"],
   "scripts": {
-    "build": "kaneo-plugin build"
+    "build": "vp run compile"
   },
   "devDependencies": {
-    "@kaneo/plugin-sdk": "latest",
-    "@types/node": "latest",
-    "@types/react": "latest",
-    "@tanstack/react-query": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "typescript": "latest",
-    "vite": "latest",
-    "zod": "latest"
+    "@kaneo/plugin-sdk": "workspace:*",
+    "@tanstack/react-query": "^5.103.2",
+    "@types/react": "^19.3.0",
+    "react": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "zod": "^4.6.5"
   }
 }
