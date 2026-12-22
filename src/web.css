@@ -1,0 +1,177 @@
+.portfolio-gantt {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.portfolio-gantt-loading,
+.portfolio-gantt-error,
+.portfolio-gantt-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 1rem;
+  color: var(--muted-foreground);
+}
+
+.portfolio-gantt-empty-hint {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.portfolio-gantt-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+}
+
+.portfolio-gantt-toolbar h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--foreground);
+}
+
+.portfolio-gantt-toolbar-info {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.portfolio-gantt-scroll {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+}
+
+.portfolio-gantt-canvas {
+  position: relative;
+  min-width: 100%;
+}
+
+.portfolio-gantt-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.portfolio-gantt-header-marker {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--border);
+  padding-left: 4px;
+  display: flex;
+  align-items: center;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  white-space: nowrap;
+}
+
+.portfolio-gantt-header-today {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--destructive);
+  z-index: 5;
+}
+
+.portfolio-gantt-body {
+  position: relative;
+}
+
+.portfolio-gantt-project {
+  border-bottom: 1px solid var(--border);
+}
+
+.portfolio-gantt-project-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+  background: var(--card);
+  cursor: pointer;
+  user-select: none;
+  border-bottom: 1px solid var(--border);
+}
+
+.portfolio-gantt-project-header:hover {
+  background: var(--accent);
+}
+
+.portfolio-gantt-project-toggle {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  width: 1rem;
+}
+
+.portfolio-gantt-project-icon {
+  font-size: 1rem;
+}
+
+.portfolio-gantt-project-name {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--foreground);
+}
+
+.portfolio-gantt-project-count {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  margin-left: auto;
+}
+
+.portfolio-gantt-row {
+  position: relative;
+  border-bottom: 1px solid var(--border);
+  background: var(--background);
+}
+
+.portfolio-gantt-row:hover {
+  background: var(--accent);
+}
+
+.portfolio-gantt-bar {
+  position: absolute;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  display: flex;
+  align-items: center;
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: grab;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  user-select: none;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-gantt-bar:hover {
+  opacity: 0.9;
+}
+
+.portfolio-gantt-bar--dragging {
+  cursor: grabbing;
+  opacity: 0.7;
+  z-index: 20;
+}
+
+.portfolio-gantt-bar-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
